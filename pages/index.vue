@@ -56,7 +56,7 @@
             </div>
           </nuxt-link>
         </li>
-        <li>
+        <li style="display: none">
           <a
             :href="`${$t('home.navigation.linkResume')}.pdf`"
             target="_blank"
